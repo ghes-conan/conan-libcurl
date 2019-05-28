@@ -116,7 +116,7 @@ class LibcurlConan(ConanFile):
             else:
                 self.requires.add("OpenSSL/1.1.1@{}/{}".format(self.user, self.channel))
 
-        self.requires.add("zlib/1.2.11@{}/{}".format(self.user, self.channel))
+        self.requires.add("zlib/1.2.11@conan/stable")
 
     def source(self):
         source_url = "https://curl.haxx.se/download/"
